@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+logs/trading_bot.log
+logs/trading_bot.log.*
